@@ -1,0 +1,630 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הגנה מלאה על העסק שלך — להבות - ציוד כיבוי אש</title>
+<meta name="description" content="גלו את מגוון ציוד כיבוי האש המקצועי של להבות. מטפי כיבוי, גלאי עשן וציוד בטיחות במחירים תחרותיים. התקשרו עוד היום!">
+<meta name="keywords" content="להבות - ציוד כיבוי אש, מטפי כיבוי, גלאי עשן, ציוד בטיחות">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+/* Zappy Attribution Header Styles */
+.zappy-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  box-shadow: 0px 4px 19px 0px rgba(0,0,0,0.04);
+  padding: 16px 10px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 21px;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 21px;
+  direction: ltr !important;
+  unicode-bidi: isolate;
+}
+
+    .zappy-header p {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 21px;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: baseline;
+      margin-bottom: 0 !important;
+      direction: ltr !important;
+    }
+
+.zappy-header .zappy-link {
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.zappy-header .zappy-link:hover {
+  opacity: 0.7;
+}</style>
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: 'c88c8d77-7bd1-4076-86cc-c1c970269051',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+
+    <style id="zappy-mobile-submenu-styles">
+      /* Mobile submenu accordion styles */
+      @media (max-width: 768px) {
+        .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu {
+          position: static !important;
+          transform: none !important;
+          box-shadow: none !important;
+          background: transparent !important;
+          margin-top: 0 !important;
+          max-height: 0;
+          overflow: hidden;
+          opacity: 0;
+          visibility: hidden;
+          transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease, padding 0.3s ease;
+          padding: 0 !important;
+          border-radius: 0 !important;
+        }
+        .sub-menu.mobile-expanded {
+          max-height: 500px !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+          padding: 8px 0 8px 16px !important;
+        }
+        [dir="rtl"] .sub-menu.mobile-expanded, html[lang="he"] .sub-menu.mobile-expanded, html[lang="ar"] .sub-menu.mobile-expanded {
+          padding: 8px 16px 8px 0 !important;
+        }
+        .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu {
+          opacity: 0; visibility: hidden; pointer-events: none;
+        }
+        .nav-menu li > .sub-menu.mobile-expanded, nav li > .sub-menu.mobile-expanded, .navbar li > .sub-menu.mobile-expanded, #navMenu li > .sub-menu.mobile-expanded {
+          opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;
+        }
+        .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) {
+          display: flex !important; flex-wrap: wrap !important; align-items: center !important;
+        }
+        .nav-menu li:has(.sub-menu) > a, nav li:has(.sub-menu) > a, .navbar li:has(.sub-menu) > a, #navMenu li:has(.sub-menu) > a {
+          flex: 1 !important;
+        }
+        .mobile-submenu-toggle {
+          display: flex !important; align-items: center !important; justify-content: center !important;
+          width: 44px !important; height: 44px !important; background: transparent !important;
+          border: none !important; cursor: pointer !important; padding: 0 !important; margin: 0 !important;
+          flex-shrink: 0 !important; -webkit-tap-highlight-color: transparent;
+        }
+        .mobile-submenu-toggle::after {
+          content: '' !important; display: block !important; width: 0 !important; height: 0 !important;
+          border-left: 6px solid transparent !important; border-right: 6px solid transparent !important;
+          border-top: 7px solid currentColor !important; transition: transform 0.3s ease !important;
+        }
+        .mobile-submenu-toggle.expanded::after { transform: rotate(180deg) !important; }
+        .nav-menu li:has(.sub-menu) > .sub-menu, nav li:has(.sub-menu) > .sub-menu, .navbar li:has(.sub-menu) > .sub-menu, #navMenu li:has(.sub-menu) > .sub-menu {
+          flex-basis: 100% !important; width: 100% !important;
+        }
+        .sub-menu a { padding: 10px 0 !important; display: block !important; font-size: 14px !important; }
+        .sub-menu a:hover { background-color: transparent !important; }
+      }
+      @media (min-width: 769px) { .mobile-submenu-toggle { display: none !important; } }
+    </style>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<!-- Zappy Attribution Header -->
+<div id="zappy-attribution-header" class="zappy-header" style="display: none;">
+  <p>Happily created by&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" class="zappy-link">Zappy</a></p>
+</div>
+<nav class="navbar" id="navbar">
+<div class="container nav-container">
+<div class="nav-brand">
+<a href="/" class="logo-link">
+<img src="/assets/business-logo.webp" alt="להבות - ציוד כיבוי אש" class="logo" />
+</a>
+</div>
+<button class="mobile-toggle" id="mobileToggle" aria-label="פתח תפריט">
+<svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+<path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+<svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+<path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+</button>
+<button class="phone-header-btn" aria-label="התקשר אלינו">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+</svg>
+</button>
+<ul class="nav-menu" id="navMenu">
+<li><a href="/products">מוצרים</a></li>
+<li><a href="/services">שירותים</a></li>
+<li><a href="/about">אודות</a></li>
+</ul>
+<div class="nav-cta-container">
+<li class="nav-cta-item"><a href="/contact" class="nav-cta-btn">צור קשר</a></li>
+</div>
+</div>
+</nav>
+<section class="hero">
+<div class="hero-overlay"></div>
+<img class="hero-img" data-placeholder="hero-1" data-context="Wide panoramic shot of modern fire safety equipment warehouse with organized shelves of fire extinguishers, smoke detectors, and emergency equipment in professional industrial setting" src="/assets/hero-hero-1.webp" alt="מחסן ציוד כיבוי אש מקצועי של להבות עם מטפי כיבוי וגלאי עשן">
+<div class="container hero-content">
+<h1>ציוד כיבוי אש מקצועי להגנה מלאה על העסק שלך</h1>
+<h3>להבות - ציוד כיבוי אש מספקת פתרונות בטיחות מתקדמים למפעלים, עסקים ומבנים. מטפי כיבוי, גלאי עשן וציוד חירום במחירים תחרותיים עם שירות מקצועי.</h3>
+<div class="hero-cta">
+<a href="/products" class="btn-primary">צפה במוצרים</a>
+<a href="/contact" class="btn-secondary">קבל הצעת מחיר</a>
+</div>
+</div>
+</section>
+<section class="intro-section">
+<div class="container">
+<div class="intro-content">
+<h2>מובילים בתחום ציוד כיבוי אש ובטיחות</h2>
+<p>להבות היא חברה מובילה בתחום ציוד כיבוי אש, המציעה מגוון רחב של מוצרים תקניים לבטיחות אש לבית ולעסק. אנו מתמחים באספקת מטפי כיבוי איכותיים, גלאי עשן מתקדמים, ציוד חירום וציוד בטיחות למפעלים ועסקים בכל הגדלים.</p>
+<p>עם ניסיון רב שנים בתחום, אנו מבינים את החשיבות של בטיחות אש ומחויבים לספק ללקוחותינו את הציוד האיכותי ביותר במחירים תחרותיים. כל המוצרים שלנו עומדים בתקני הבטיחות הישראליים והבינלאומיים, ומגיעים עם אחריות מלאה ושירות לקוחות מצוין.</p>
+<p>אנו משרתים מגוון רחב של לקוחות, החל מבעלי עסקים קטנים ובינוניים, דרך מנהלי נכסים ומבנים, מרכזי תעשייה וייצור, יועצי בטיחות אש ועד חברות בנייה ותשתיות. הצוות המקצועי שלנו זמין לייעוץ ותמיכה בבחירת הציוד המתאים ביותר לצרכים הספציפיים של כל לקוח.</p>
+</div>
+</div>
+</section>
+<section class="products-highlight">
+<div class="container">
+<h2>המוצרים המובילים שלנו</h2>
+<div class="products-grid">
+<div class="product-card">
+<img data-placeholder="service-1" data-context="Professional red fire extinguisher being held by safety inspector in industrial facility with clear product details visible" src="/assets/service-service-1.webp" alt="מטף כיבוי אש אדום מקצועי מסדרת להבות">
+<div class="product-content">
+<h3>מטפי כיבוי</h3>
+<p>מגוון מלא של מטפי כיבוי איכותיים - מטפי אבקה, מטפי קצף, מטפי CO2 ומטפי מים. כל המטפים תקניים ועומדים בתקן הישראלי, מתאימים לכל סוג של שריפה ובכל גודל נדרש.</p>
+</div>
+</div>
+<div class="product-card">
+<img data-placeholder="service-2" data-context="Modern white smoke detector installed on ceiling in office space with LED indicator light showing active status" src="/assets/service-service-2.webp" alt="גלאי עשן מתקדם מותקן בתקרה במשרד">
+<div class="product-content">
+<h3>גלאי עשן</h3>
+<p>גלאי עשן מתקדמים עם טכנולוגיה חדשנית לזיהוי מוקדם של שריפות. מערכות גילוי עשן אלחוטיות וקוויות, מתאימות למבנים מגורים ועסקיים, עם אפשרות חיבור למערכות אזעקה מרכזיות.</p>
+</div>
+</div>
+<div class="product-card">
+<img data-placeholder="service-3" data-context="Emergency exit sign with green LED lighting and directional arrow mounted above doorway in modern building" src="/assets/service-service-3.webp" alt="תאורת חירום ירוקה עם חץ כיוון מעל דלת יציאה">
+<div class="product-content">
+<h3>ציוד חירום</h3>
+<p>ציוד חירום מקיף כולל תאורת חירום, שלטי יציאה, פנסים נטענים וערכות עזרה ראשונה. כל הציוד עומד בתקנים ומבטיח פעולה אמינה בשעת חירום.</p>
+</div>
+</div>
+<div class="product-card">
+<img data-placeholder="service-4" data-context="Safety equipment kit with protective gloves, safety goggles, hard hat and reflective vest arranged professionally" src="/assets/service-service-4.webp" alt="ערכת ציוד בטיחות עם כפפות, משקפי מגן וקסדה">
+<div class="product-content">
+<h3>ציוד בטיחות</h3>
+<p>מגוון רחב של ציוד בטיחות אישי וקבוצתי - קסדות, כפפות, משקפי מגן, אפודים זוהרים, נעלי בטיחות ועוד. ציוד איכותי המתאים לכל סביבת עבודה.</p>
+</div>
+</div>
+<div class="product-card">
+<img data-placeholder="service-5" data-context="Large wheeled fire extinguisher cart with 50kg capacity in red color positioned in industrial warehouse" src="/assets/service-service-5.webp" alt="גלגלון כיבוי אש גדול על גלגלים במחסן תעשייתי">
+<div class="product-content">
+<h3>גלגלוני כיבוי</h3>
+<p>גלגלוני כיבוי במשקלים שונים למפעלים ומתקנים תעשייתיים. מערכות כיבוי ניידות בקיבולת גדולה, קלות להפעלה ומתאימות לשריפות גדולות.</p>
+</div>
+</div>
+<div class="product-card">
+<img data-placeholder="service-6" data-context="Emergency lighting system with battery backup mounted on wall showing bright LED illumination in hallway" src="/assets/service-service-6.webp" alt="מערכת תאורת חירום עם גיבוי סוללה מותקנת על קיר במסדרון">
+<div class="product-content">
+<h3>תאורת חירום</h3>
+<p>מערכות תאורת חירום מתקדמות עם סוללות גיבוי, תאורת LED חסכונית ועמידה. פתרונות תאורה לכל סוג של מבנה, עם אפשרות לניטור ובקרה מרחוק.</p>
+</div>
+</div>
+</div>
+<div class="cta-section">
+<a href="/products" class="btn-primary">צפה בכל המוצרים</a>
+</div>
+</div>
+</section>
+<section class="why-choose">
+<div class="container">
+<h2>למה לבחור בלהבות - ציוד כיבוי אש?</h2>
+<div class="features-grid">
+<div class="feature-item">
+<div class="feature-icon">
+<i class="fas fa-shield-alt"></i>
+</div>
+<h3>מוצרים תקניים ומאושרים</h3>
+<p>כל המוצרים שלנו עומדים בתקני הבטיחות הישראליים והבינלאומיים, ומגיעים עם אישורים מלאים ואחריות.</p>
+</div>
+<div class="feature-item">
+<div class="feature-icon">
+<i class="fas fa-dollar-sign"></i>
+</div>
+<h3>מחירים תחרותיים</h3>
+<p>אנו מציעים מחירים הוגנים ותחרותיים על כל מוצרי הבטיחות שלנו, עם אפשרות להנחות כמות לעסקים גדולים.</p>
+</div>
+<div class="feature-item">
+<div class="feature-icon">
+<i class="fas fa-truck"></i>
+</div>
+<h3>משלוח מהיר</h3>
+<p>שירות משלוח מהיר ואמין לכל רחבי הארץ. אנו דואגים שהציוד יגיע אליכם במהירות ובבטחה.</p>
+</div>
+<div class="feature-item">
+<div class="feature-icon">
+<i class="fas fa-headset"></i>
+</div>
+<h3>שירות לקוחות מעולה</h3>
+<p>צוות מקצועי ומנוסה זמין לייעוץ, תמיכה וסיוע בבחירת הציוד המתאים ביותר לצרכים שלכם.</p>
+</div>
+<div class="feature-item">
+<div class="feature-icon">
+<i class="fas fa-certificate"></i>
+</div>
+<h3>ניסיון ומומחיות</h3>
+<p>שנים של ניסיון בתחום ציוד כיבוי אש ובטיחות, עם ידע מעמיק בתקנות ובדרישות הבטיחות.</p>
+</div>
+<div class="feature-item">
+<div class="feature-icon">
+<i class="fas fa-users"></i>
+</div>
+<h3>מגוון לקוחות</h3>
+<p>אנו משרתים עסקים קטנים, מפעלים גדולים, חברות בנייה, יועצי בטיחות ומנהלי נכסים בכל הארץ.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="cta-banner">
+<div class="container">
+<div class="cta-content">
+<h2>מוכנים להגן על העסק שלכם?</h2>
+<p>צרו קשר עוד היום לייעוץ מקצועי והצעת מחיר מותאמת אישית. הצוות שלנו זמין לענות על כל שאלה ולסייע לכם בבחירת הציוד המתאים.</p>
+<a href="/contact" class="btn-primary">קבל הצעת מחיר</a>
+</div>
+</div>
+</section>
+<a href="https://wa.me/[whatsapp_handle]" target="_blank" class="whatsapp-float" aria-label="WhatsApp" rel="noopener noreferrer">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Legal Footer -->
+    <footer class="legal-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="all-rights-reserved">
+            <p>© 2025 להבות - ציוד כיבוי אש. כל הזכויות שמורות.</p>
+          </div>
+          <div class="footer-social"><a href="https://facebook.com/[facebook_handle]" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+<a href="https://instagram.com/[instagram_handle]" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/[whatsapp_handle]" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+          <div class="footer-legal">
+            <a href="/privacy" aria-label="מדיניות פרטיות">
+              מדיניות פרטיות
+            </a>
+            <span class="separator">|</span>
+            <a href="/accessibility" aria-label="נגישות">
+              נגישות
+            </a>
+            <span class="separator">|</span>
+            <a href="/terms" aria-label="תנאי שימוש">
+              תנאי שימוש
+            </a>
+          </div>
+        </div>
+        <div class="zappy-attribution">
+          <p>נוצר באמצעות&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Zappy</a></p>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Zappy Attribution Header Script -->
+<script>
+(function() {
+  var websiteId = 'c88c8d77-7bd1-4076-86cc-c1c970269051';
+  
+  // Don't show header in preview mode
+  var currentUrl = window.location.href;
+  var isPreview = currentUrl.includes('/preview/') || 
+                  currentUrl.includes('/preview-fullscreen/') || 
+                  currentUrl.includes('localhost:5001') ||
+                  currentUrl.includes('localhost:3000');
+  
+  if (isPreview) {
+    return; // Exit early in preview mode
+  }
+  
+  fetch('https://api.zappy5.com/api/website/' + websiteId + '/tier')
+    .then(function(response) { return response.json(); })
+    .then(function(data) {
+      if (data.showAttribution) {
+        var header = document.getElementById('zappy-attribution-header');
+        if (header) {
+          // Use dynamic announcement content if available
+          if (data.announcement && data.announcement.html) {
+            header.innerHTML = data.announcement.html;
+          }
+          // Apply fixed positioning styles inline (works for existing sites too)
+          header.style.cssText = 'position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; z-index: 99999 !important; display: flex !important; justify-content: center !important; align-items: center !important; text-align: center !important; box-sizing: border-box !important;';
+          // Fix child elements that might have position: fixed from old CSS
+          var children = header.querySelectorAll('*');
+          for (var i = 0; i < children.length; i++) {
+            children[i].style.position = 'static';
+          }
+          // Get header height
+          var headerHeight = header.offsetHeight;
+          // Find and fix navbar to be fixed as well (prevents gap at top of page)
+          var navSelectors = ['nav', '.navbar', '.nav'];
+          var navbar = null;
+          for (var j = 0; j < navSelectors.length; j++) {
+            navbar = document.querySelector(navSelectors[j]);
+            if (navbar && navbar.id !== 'zappy-attribution-header') break;
+            navbar = null;
+          }
+          if (navbar) {
+            var navbarHeight = navbar.offsetHeight;
+            navbar.style.cssText += '; position: fixed !important; top: ' + headerHeight + 'px !important; left: 0 !important; right: 0 !important; width: 100% !important; z-index: 99998 !important;';
+            document.body.style.paddingTop = (headerHeight + navbarHeight) + 'px';
+          } else {
+            document.body.style.paddingTop = headerHeight + 'px';
+          }
+        }
+      }
+    })
+    .catch(function(error) {
+      console.error('Failed to check tier:', error);
+    });
+})();
+</script>
+    <div data-integration="accessibility:toolbar"></div>
+
+    <script id="zappy-mobile-submenu-script">
+    (function() {
+      function initMobileSubmenuToggles() {
+        if (window.innerWidth > 768) {
+          document.querySelectorAll('.mobile-submenu-toggle').forEach(function(btn) { btn.remove(); });
+          document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) { menu.classList.remove('mobile-expanded'); });
+          return;
+        }
+        var items = document.querySelectorAll('.nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu)');
+        items.forEach(function(li) {
+          if (li.querySelector('.mobile-submenu-toggle')) return;
+          var submenu = li.querySelector('.sub-menu');
+          var parentLink = li.querySelector(':scope > a');
+          if (!submenu || !parentLink) return;
+          var toggleBtn = document.createElement('button');
+          toggleBtn.className = 'mobile-submenu-toggle';
+          toggleBtn.setAttribute('aria-label', 'Toggle submenu');
+          toggleBtn.setAttribute('type', 'button');
+          parentLink.insertAdjacentElement('afterend', toggleBtn);
+          toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault(); e.stopPropagation();
+            document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) {
+              if (menu !== submenu) { menu.classList.remove('mobile-expanded'); var t = menu.parentElement.querySelector('.mobile-submenu-toggle'); if(t) t.classList.remove('expanded'); }
+            });
+            submenu.classList.toggle('mobile-expanded');
+            toggleBtn.classList.toggle('expanded');
+          });
+        });
+      }
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initMobileSubmenuToggles); }
+      else { initMobileSubmenuToggles(); }
+      var resizeTimer; window.addEventListener('resize', function() { clearTimeout(resizeTimer); resizeTimer = setTimeout(initMobileSubmenuToggles, 250); });
+    })();
+    </script>
+    <script src="/script.js"></script>
+</body></html>
